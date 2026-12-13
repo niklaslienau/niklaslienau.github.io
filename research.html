@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Research · Niklas Lienau</title>
+  <meta name="description" content="Research and working papers by Niklas Lienau." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-name" href="index.html">Niklas Lienau</a>
+    <ul class="nav-links">
+      <li><a href="index.html">About</a></li>
+      <li><a href="research.html" class="active" aria-current="page">Research</a></li>
+      <li><a href="cv.html">CV</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <h1 class="page-title">Research</h1>
+
+  <section>
+    <h2>Work in Progress</h2>
+    <div class="paper">
+      <p class="paper-title">Estimation of Quantile Treatment Effects in Semiparametric
+Triangular Models</p>
+      <p class="abstract-label"><strong>Abstract</strong></p>
+      <p>
+Causal effects of a continuous, endogenous treatment can vary jointly across the outcome
+distribution and across treatment levels. I study such heterogeneous effects as a quantile
+treatment effect (QTE) process in a triangular model using the control function approach.
+While fully nonparametric control function approaches suffer from the curse of dimensionality
+and require full support conditions on the instrument, existing semiparametric alternatives
+restrict effect heterogeneity. Instead, I impose a semiparametric structure that allows for
+nonparametric flexibility of the QTE process across quantile and treatment levels and, at
+the same time, circumvents the aforementioned curse by controlling for covariates linearly.
+Estimation is carried out via a two-step procedure: a linear first-stage regression delivers the
+control function, and a B-spline series quantile regression recovers the QTE process in the
+second stage. To conduct inference, I propose a weighted bootstrap that is shown to yield
+confidence bands that are asymptotically valid uniformly across quantile and treatment levels.
+An empirical illustration revisits the compulsory schooling instrument of Angrist and Krueger
+(1991) and establishes that marginal returns to schooling are nonmonotone across education
+levels and largely homogeneous across the wage distribution.
+      </p>
+      <!-- Uncomment and point to real files when ready:
+      <div class="paper-links">
+        <a href="draft.pdf">Draft</a>
+        <a href="slides.pdf">Slides</a>
+      </div>
+      -->
+    </div>
+  </section>
+</main>
+
+<footer>© 2026 Niklas Lienau</footer>
+</body>
+</html>
